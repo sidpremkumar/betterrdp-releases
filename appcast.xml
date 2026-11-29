@@ -3,15 +3,16 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.152</title>
-      <pubDate>Sun, 29 Nov 2026 15:57:52 +0000</pubDate>
-      <sparkle:version>202611291556</sparkle:version>
-      <sparkle:shortVersionString>1.0.152</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.154</title>
+      <pubDate>Sun, 29 Nov 2026 16:23:21 +0000</pubDate>
+      <sparkle:version>202611291621</sparkle:version>
+      <sparkle:shortVersionString>1.0.154</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>Fixed: unlocking the Mac from the phone could fail when the Mac's display was already awake</li>
+<li>Connecting to a locked Mac no longer shows 10+ seconds of black before the unlock screen</li>
+<li>Experimental focus stream now follows the app you are actually using</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.152-202611291556/BetterRDP-1.0.152-202611291556.zip" type="application/octet-stream" sparkle:edSignature="E9AVtNLid1dAqUtvw582VfXnAET/pXTwZ747/8fB3lMMGZiMQUTKwKvbXy0639oSbVt+pWCpu/DRNjTLz33MBA==" length="6428071" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.154-202611291621/BetterRDP-1.0.154-202611291621.zip" type="application/octet-stream" sparkle:edSignature="kURc0iCE9pWruLdljmrflxZ2cj5z4lREHZpziJzoMwzP55ZEzhtu7bREPpCC7ZcT6MJLnzqmb8o0Z/bnogZsBQ==" length="6439011" />
     </item>
   </channel>
 </rss>
