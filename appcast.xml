@@ -3,15 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.151</title>
-      <pubDate>Sun, 29 Nov 2026 15:52:35 +0000</pubDate>
-      <sparkle:version>202611291551</sparkle:version>
-      <sparkle:shortVersionString>1.0.151</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.152</title>
+      <pubDate>Sun, 29 Nov 2026 15:57:52 +0000</pubDate>
+      <sparkle:version>202611291556</sparkle:version>
+      <sparkle:shortVersionString>1.0.152</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>See which BetterRDP version each paired Mac and device is running</li>
+<li>Fixed: unlocking the Mac from the phone could fail when the Mac's display was already awake</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.151-202611291551/BetterRDP-1.0.151-202611291551.zip" type="application/octet-stream" sparkle:edSignature="N7y095hMPMI6RbREbavHQToGjV+qkJnUvVqf6FJraGoI8TLn/YrpdvYfHQeDmPgaU5almZWw6629iLjpLN87BA==" length="6427393" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.152-202611291556/BetterRDP-1.0.152-202611291556.zip" type="application/octet-stream" sparkle:edSignature="E9AVtNLid1dAqUtvw582VfXnAET/pXTwZ747/8fB3lMMGZiMQUTKwKvbXy0639oSbVt+pWCpu/DRNjTLz33MBA==" length="6428071" />
     </item>
   </channel>
 </rss>
