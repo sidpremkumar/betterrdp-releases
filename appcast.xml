@@ -3,16 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.154</title>
-      <pubDate>Sun, 29 Nov 2026 16:23:21 +0000</pubDate>
-      <sparkle:version>202611291621</sparkle:version>
-      <sparkle:shortVersionString>1.0.154</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.157</title>
+      <pubDate>Sun, 29 Nov 2026 23:45:20 +0000</pubDate>
+      <sparkle:version>202611292343</sparkle:version>
+      <sparkle:shortVersionString>1.0.157</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>Connecting to a locked Mac no longer shows 10+ seconds of black before the unlock screen</li>
-<li>Experimental focus stream now follows the app you are actually using</li>
+<li>Wi-Fi to cellular handover works again with a single relay: the phone's backup connection now has its own registration and no longer fights the main one</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.154-202611291621/BetterRDP-1.0.154-202611291621.zip" type="application/octet-stream" sparkle:edSignature="kURc0iCE9pWruLdljmrflxZ2cj5z4lREHZpziJzoMwzP55ZEzhtu7bREPpCC7ZcT6MJLnzqmb8o0Z/bnogZsBQ==" length="6439011" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.157-202611292343/BetterRDP-1.0.157-202611292343.zip" type="application/octet-stream" sparkle:edSignature="YQsn+mSYoivU+KhKQ47kpZCupvcDn+9sVzUmXW+wawrsN8vU86ETvXB5CvHbQll1dY9Je9daRGGT3MWm3nZ5Dg==" length="6440545" />
     </item>
   </channel>
 </rss>
