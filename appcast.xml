@@ -3,15 +3,16 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.147</title>
-      <pubDate>Sat, 28 Nov 2026 16:51:31 +0000</pubDate>
-      <sparkle:version>202611281650</sparkle:version>
-      <sparkle:shortVersionString>1.0.147</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.150</title>
+      <pubDate>Sun, 29 Nov 2026 15:12:33 +0000</pubDate>
+      <sparkle:version>202611291511</sparkle:version>
+      <sparkle:shortVersionString>1.0.150</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>Scroll prediction no longer shifts the Dock or overlapping windows along with the page</li>
+<li>Faster quality recovery: the Mac now tests the connection when you start interacting, instead of waiting for traffic</li>
+<li>Experimental (off by default): a sharper second stream for the window you are working in</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.147-202611281650/BetterRDP-1.0.147-202611281650.zip" type="application/octet-stream" sparkle:edSignature="13Qjz/NsV717BUFkIbfnnGFsVP2488rdhtANWteA0MMwec3SwidM1TKGetTNZkZYG49nwynXctHz3uRAgMZZBA==" length="6353548" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.150-202611291511/BetterRDP-1.0.150-202611291511.zip" type="application/octet-stream" sparkle:edSignature="KOhjRbWUbLksk+h73tECyWRNgQcjrod4KhbrFFUHzJeb5//2qHfHCYYdCzbMrwy7y+qlV/QnZec/yFhV9ujSCA==" length="6413901" />
     </item>
   </channel>
 </rss>
