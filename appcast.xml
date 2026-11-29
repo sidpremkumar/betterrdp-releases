@@ -3,16 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.150</title>
-      <pubDate>Sun, 29 Nov 2026 15:12:33 +0000</pubDate>
-      <sparkle:version>202611291511</sparkle:version>
-      <sparkle:shortVersionString>1.0.150</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.151</title>
+      <pubDate>Sun, 29 Nov 2026 15:52:35 +0000</pubDate>
+      <sparkle:version>202611291551</sparkle:version>
+      <sparkle:shortVersionString>1.0.151</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>Faster quality recovery: the Mac now tests the connection when you start interacting, instead of waiting for traffic</li>
-<li>Experimental (off by default): a sharper second stream for the window you are working in</li>
+<li>See which BetterRDP version each paired Mac and device is running</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.150-202611291511/BetterRDP-1.0.150-202611291511.zip" type="application/octet-stream" sparkle:edSignature="KOhjRbWUbLksk+h73tECyWRNgQcjrod4KhbrFFUHzJeb5//2qHfHCYYdCzbMrwy7y+qlV/QnZec/yFhV9ujSCA==" length="6413901" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.151-202611291551/BetterRDP-1.0.151-202611291551.zip" type="application/octet-stream" sparkle:edSignature="N7y095hMPMI6RbREbavHQToGjV+qkJnUvVqf6FJraGoI8TLn/YrpdvYfHQeDmPgaU5almZWw6629iLjpLN87BA==" length="6427393" />
     </item>
   </channel>
 </rss>
