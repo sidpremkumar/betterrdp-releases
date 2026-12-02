@@ -3,16 +3,16 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.159</title>
-      <pubDate>Wed, 02 Dec 2026 16:17:12 +0000</pubDate>
-      <sparkle:version>202612021615</sparkle:version>
-      <sparkle:shortVersionString>1.0.159</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.161</title>
+      <pubDate>Wed, 02 Dec 2026 16:46:39 +0000</pubDate>
+      <sparkle:version>202612021645</sparkle:version>
+      <sparkle:shortVersionString>1.0.161</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix(input): never leave a mouse button stuck on the host</li>
-<li>docs(paper): standby tokens, capacity probes, three more post-mortems</li>
+<li>The rate controller no longer cuts or raises quality in the second or two after you stop scrolling</li>
+<li>Slow links: the connection's capacity is now learned instead of being forgotten on every burst</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.159-202612021615/BetterRDP-1.0.159-202612021615.zip" type="application/octet-stream" sparkle:edSignature="aTaeYTQqkFtMyDhN67XghtrRqHXavKav9ttgBlLx2xGRhdeuONEkYmzCeNrOat0w3oOJT+0NhIoT6eRcC58XBQ==" length="6444117" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.161-202612021645/BetterRDP-1.0.161-202612021645.zip" type="application/octet-stream" sparkle:edSignature="cF79TeM9XtcEqS0KqvJMnQzNtrOfxRPbketNEjZxgQQ27TEqBElkPr+OnbnhYjoJ45XJ+zt9Jn8ZhDB8o3t6Dg==" length="6490200" />
     </item>
   </channel>
 </rss>
