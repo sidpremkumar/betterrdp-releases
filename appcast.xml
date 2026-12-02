@@ -3,17 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.164</title>
-      <pubDate>Wed, 02 Dec 2026 22:52:03 +0000</pubDate>
-      <sparkle:version>202612022251</sparkle:version>
-      <sparkle:shortVersionString>1.0.164</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.165</title>
+      <pubDate>Wed, 02 Dec 2026 23:07:04 +0000</pubDate>
+      <sparkle:version>202612022305</sparkle:version>
+      <sparkle:shortVersionString>1.0.165</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix(host): a display switch is not a path change; unstick probes; settle mirror fits</li>
-<li>feat(ios): iPhone keyboard in laptop deck, autocorrect, display text size</li>
-<li>docs(paper): architecture figure, catalog count, limitations, conclusion, appendix B</li>
+<li>feat: combine all displays onto the mirrored one while a client is connected</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.164-202612022251/BetterRDP-1.0.164-202612022251.zip" type="application/octet-stream" sparkle:edSignature="0BSmhOaeG+qKQ6HGatcWKvMor9AFWc+hgtako3l6fXlSSVAqxZ4K30w/G7RPXM8C7G4eKD/n6K8AWROhWEBXCQ==" length="6492931" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.165-202612022305/BetterRDP-1.0.165-202612022305.zip" type="application/octet-stream" sparkle:edSignature="BQFAdYpkpzFMSENiyPflYMy3R8tbw/wsPSO52mAnkomOoL21EEWqEJ2EqgRXHpU9xvan2VBXHsoE+2iApqwjAw==" length="6510807" />
     </item>
   </channel>
 </rss>
