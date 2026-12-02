@@ -3,16 +3,17 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.161</title>
-      <pubDate>Wed, 02 Dec 2026 16:46:39 +0000</pubDate>
-      <sparkle:version>202612021645</sparkle:version>
-      <sparkle:shortVersionString>1.0.161</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.164</title>
+      <pubDate>Wed, 02 Dec 2026 22:52:03 +0000</pubDate>
+      <sparkle:version>202612022251</sparkle:version>
+      <sparkle:shortVersionString>1.0.164</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>The rate controller no longer cuts or raises quality in the second or two after you stop scrolling</li>
-<li>Slow links: the connection's capacity is now learned instead of being forgotten on every burst</li>
+<li>fix(host): a display switch is not a path change; unstick probes; settle mirror fits</li>
+<li>feat(ios): iPhone keyboard in laptop deck, autocorrect, display text size</li>
+<li>docs(paper): architecture figure, catalog count, limitations, conclusion, appendix B</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.161-202612021645/BetterRDP-1.0.161-202612021645.zip" type="application/octet-stream" sparkle:edSignature="cF79TeM9XtcEqS0KqvJMnQzNtrOfxRPbketNEjZxgQQ27TEqBElkPr+OnbnhYjoJ45XJ+zt9Jn8ZhDB8o3t6Dg==" length="6490200" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.164-202612022251/BetterRDP-1.0.164-202612022251.zip" type="application/octet-stream" sparkle:edSignature="0BSmhOaeG+qKQ6HGatcWKvMor9AFWc+hgtako3l6fXlSSVAqxZ4K30w/G7RPXM8C7G4eKD/n6K8AWROhWEBXCQ==" length="6492931" />
     </item>
   </channel>
 </rss>
