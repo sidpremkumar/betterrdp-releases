@@ -3,20 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.171</title>
-      <pubDate>Thu, 03 Dec 2026 11:05:28 +0000</pubDate>
-      <sparkle:version>202612031104</sparkle:version>
-      <sparkle:shortVersionString>1.0.171</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.172</title>
+      <pubDate>Thu, 03 Dec 2026 11:13:41 +0000</pubDate>
+      <sparkle:version>202612031112</sparkle:version>
+      <sparkle:shortVersionString>1.0.172</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>feat(security): post-quantum hybrid key exchange (X25519 + ML-KEM-768)</li>
-<li>fix(ios): a stale scheduled redial replaced the foreground dial with a dead session</li>
-<li>fix(ios): stop waiting out dead sockets on reconnect</li>
-<li>docs(paper): rebuild PDF</li>
-<li>docs(paper): compile cleanly under tectonic; rebuilt PDF</li>
-<li>fix(ios): laptop iPhone-keyboard bar spacing</li>
+<li>feat(security): post-quantum authentication via a per-pairing shared secret</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.171-202612031104/BetterRDP-1.0.171-202612031104.zip" type="application/octet-stream" sparkle:edSignature="c/282dgcNKf5mGW7vykSU7XENRLDi3fwnfWyaX3dMMJdXIXSZdUp+hIoBbDCIEGIye8aclAXOhMp2CVJ2AUuDQ==" length="6549239" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.172-202612031112/BetterRDP-1.0.172-202612031112.zip" type="application/octet-stream" sparkle:edSignature="tMM0fexfUfDBhWXdGVlm7C+6mC/QqSfmCylSDmWxmkt7B7Xh0NSTTjZde5sfs+1Is1ZzsmqTt2/ai2Y/1lb1Dg==" length="6581369" />
     </item>
   </channel>
 </rss>
