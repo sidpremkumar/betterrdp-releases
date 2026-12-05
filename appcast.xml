@@ -3,15 +3,17 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.178</title>
-      <pubDate>Sat, 05 Dec 2026 18:22:24 +0000</pubDate>
-      <sparkle:version>202612051821</sparkle:version>
-      <sparkle:shortVersionString>1.0.178</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.181</title>
+      <pubDate>Sat, 05 Dec 2026 18:57:21 +0000</pubDate>
+      <sparkle:version>202612051855</sparkle:version>
+      <sparkle:shortVersionString>1.0.181</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>feat(telemetry): central collection through a blind collector</li>
+<li>fix(ios): word-delete no longer jumps; two-way text clipboard; real Shift above the keyboard</li>
+<li>fix(deploy): brace a variable followed by a non-ASCII character</li>
+<li>feat(telemetry): in-place collector deploy script; connect timeout</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.178-202612051821/BetterRDP-1.0.178-202612051821.zip" type="application/octet-stream" sparkle:edSignature="T2Q61k40QO1qD4aU81psve0QdBS7OVtZBMNIWVqqqMUBRBURZI4Vw77cf/Ob1MTUyyeurBNCS+o83+WFw/D1CQ==" length="6678514" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.181-202612051855/BetterRDP-1.0.181-202612051855.zip" type="application/octet-stream" sparkle:edSignature="PsVQ1RsoGmg7TTXDiLF+0cLXaftwRImyPmHikEbMkv5Zf88C61LdSBFhX6fwIhV5MJm25DghC9KMsnYRwdV8AQ==" length="6692370" />
     </item>
   </channel>
 </rss>
