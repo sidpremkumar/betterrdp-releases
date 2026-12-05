@@ -3,17 +3,16 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.181</title>
-      <pubDate>Sat, 05 Dec 2026 18:57:21 +0000</pubDate>
-      <sparkle:version>202612051855</sparkle:version>
-      <sparkle:shortVersionString>1.0.181</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.183</title>
+      <pubDate>Sat, 05 Dec 2026 19:48:14 +0000</pubDate>
+      <sparkle:version>202612051946</sparkle:version>
+      <sparkle:shortVersionString>1.0.183</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix(ios): word-delete no longer jumps; two-way text clipboard; real Shift above the keyboard</li>
-<li>fix(deploy): brace a variable followed by a non-ASCII character</li>
-<li>feat(telemetry): in-place collector deploy script; connect timeout</li>
+<li>feat(telemetry): the phone carries the vault between Macs</li>
+<li>fix(deploy): no AWS pager, and say where and why the script stopped</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.181-202612051855/BetterRDP-1.0.181-202612051855.zip" type="application/octet-stream" sparkle:edSignature="PsVQ1RsoGmg7TTXDiLF+0cLXaftwRImyPmHikEbMkv5Zf88C61LdSBFhX6fwIhV5MJm25DghC9KMsnYRwdV8AQ==" length="6692370" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.183-202612051946/BetterRDP-1.0.183-202612051946.zip" type="application/octet-stream" sparkle:edSignature="HnfGeHD6Z43K/iupl6Dkl5Sk8Rz1F0DmCbXs8AxyoauAmMACAhWeQTJ9Bd7NiEdXJGCtEd5aOqptsA3G2pb1CQ==" length="6702874" />
     </item>
   </channel>
 </rss>
