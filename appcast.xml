@@ -3,19 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.177</title>
-      <pubDate>Sat, 05 Dec 2026 14:24:48 +0000</pubDate>
-      <sparkle:version>202612051423</sparkle:version>
-      <sparkle:shortVersionString>1.0.177</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.178</title>
+      <pubDate>Sat, 05 Dec 2026 18:22:24 +0000</pubDate>
+      <sparkle:version>202612051821</sparkle:version>
+      <sparkle:shortVersionString>1.0.178</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix(input): apply keys in typed order; never ack past a missing one</li>
-<li>feat(bench): device ablation tooling for the paper</li>
-<li>feat(ios): save the Mac's password behind Face ID / Touch ID</li>
-<li>feat(ios): app-switcher key on the laptop deck; gap above iOS keyboard</li>
-<li>docs(paper): handshake is hybrid ML-KEM + pre-shared key</li>
+<li>feat(telemetry): central collection through a blind collector</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.177-202612051423/BetterRDP-1.0.177-202612051423.zip" type="application/octet-stream" sparkle:edSignature="sTRq4SyKgqC3kI1jQIz+fP/5yLM0PrS7KCxesivOTrYoCiMHyc9MlOVFJbjPrEiy3Oy9kjDxvnzObn3OwN3sBg==" length="6620625" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.178-202612051821/BetterRDP-1.0.178-202612051821.zip" type="application/octet-stream" sparkle:edSignature="T2Q61k40QO1qD4aU81psve0QdBS7OVtZBMNIWVqqqMUBRBURZI4Vw77cf/Ob1MTUyyeurBNCS+o83+WFw/D1CQ==" length="6678514" />
     </item>
   </channel>
 </rss>
