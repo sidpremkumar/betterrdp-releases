@@ -3,16 +3,18 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.183</title>
-      <pubDate>Sat, 05 Dec 2026 19:48:14 +0000</pubDate>
-      <sparkle:version>202612051946</sparkle:version>
-      <sparkle:shortVersionString>1.0.183</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.187</title>
+      <pubDate>Tue, 08 Dec 2026 14:46:57 +0000</pubDate>
+      <sparkle:version>202612081445</sparkle:version>
+      <sparkle:shortVersionString>1.0.187</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>feat(telemetry): the phone carries the vault between Macs</li>
-<li>fix(deploy): no AWS pager, and say where and why the script stopped</li>
+<li>fix(host): stop the host's own stalls from collapsing the rate on a fast LAN</li>
+<li>docs(paper): catalog checked against DECISIONS.md; verifying runs added</li>
+<li>docs(paper): warm-start field numbers, the 2026-09-09 uplink rows, five more post-mortems</li>
+<li>fix(ios): modifier strip sits above the keyboard, not under its suggestion bar</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.183-202612051946/BetterRDP-1.0.183-202612051946.zip" type="application/octet-stream" sparkle:edSignature="HnfGeHD6Z43K/iupl6Dkl5Sk8Rz1F0DmCbXs8AxyoauAmMACAhWeQTJ9Bd7NiEdXJGCtEd5aOqptsA3G2pb1CQ==" length="6702874" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.187-202612081445/BetterRDP-1.0.187-202612081445.zip" type="application/octet-stream" sparkle:edSignature="wM0AvEj3E1Put/khoqJQewBR0+FALb69ykL++n39NenbhTxx7Yof0AmVbgsmLk9exq+iFXoZ8ug0HMT7OXvDBQ==" length="6701674" />
     </item>
   </channel>
 </rss>
