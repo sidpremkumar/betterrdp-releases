@@ -3,18 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.187</title>
-      <pubDate>Tue, 08 Dec 2026 14:46:57 +0000</pubDate>
-      <sparkle:version>202612081445</sparkle:version>
-      <sparkle:shortVersionString>1.0.187</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.188</title>
+      <pubDate>Tue, 08 Dec 2026 22:36:34 +0000</pubDate>
+      <sparkle:version>202612082235</sparkle:version>
+      <sparkle:shortVersionString>1.0.188</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix(host): stop the host's own stalls from collapsing the rate on a fast LAN</li>
-<li>docs(paper): catalog checked against DECISIONS.md; verifying runs added</li>
-<li>docs(paper): warm-start field numbers, the 2026-09-09 uplink rows, five more post-mortems</li>
-<li>fix(ios): modifier strip sits above the keyboard, not under its suggestion bar</li>
+<li>fix(host): an orphaned capture garbled the stream for 12 s after unlock</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.187-202612081445/BetterRDP-1.0.187-202612081445.zip" type="application/octet-stream" sparkle:edSignature="wM0AvEj3E1Put/khoqJQewBR0+FALb69ykL++n39NenbhTxx7Yof0AmVbgsmLk9exq+iFXoZ8ug0HMT7OXvDBQ==" length="6701674" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.188-202612082235/BetterRDP-1.0.188-202612082235.zip" type="application/octet-stream" sparkle:edSignature="m/UjnUOp/T796B9g9knF4s3eKf12quHzxk2nTKrvpN4scchcmkpRttij+TogWqTGLVq0V7UdGGxeF8V/6gt0BQ==" length="6702744" />
     </item>
   </channel>
 </rss>
