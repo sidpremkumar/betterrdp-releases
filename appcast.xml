@@ -3,15 +3,16 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.204</title>
-      <pubDate>Wed, 09 Dec 2026 17:51:32 +0000</pubDate>
-      <sparkle:version>202612091750</sparkle:version>
-      <sparkle:shortVersionString>1.0.204</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.206</title>
+      <pubDate>Wed, 09 Dec 2026 21:08:33 +0000</pubDate>
+      <sparkle:version>202612092107</sparkle:version>
+      <sparkle:shortVersionString>1.0.206</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>feat(experimental): exact fit — real displays mirror a virtual one of the client's shape</li>
+<li>fix(host): exact fit sizes the stream from the desktop's actual size</li>
+<li>fix(ios): keyboard deck no longer shrinks the Mac picture</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.204-202612091750/BetterRDP-1.0.204-202612091750.zip" type="application/octet-stream" sparkle:edSignature="DuN4Gq0C9S5SeISnvTYHwX930QhRuxGBzx4NBprD7pB8j9xM7OTplypuvN5H/YqO7yj/roO78wi09kiRVw0xDQ==" length="6741151" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.206-202612092107/BetterRDP-1.0.206-202612092107.zip" type="application/octet-stream" sparkle:edSignature="OHO9LgA7uHKqxjg02Is6n4pQyFwi3oUiCPvoyJ2mpVn12qlnqEvFkXyvvPZ7omtjZYLFZEPwNuhjqts595KWDA==" length="6742132" />
     </item>
   </channel>
 </rss>
