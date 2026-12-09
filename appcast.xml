@@ -3,15 +3,18 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.188</title>
-      <pubDate>Tue, 08 Dec 2026 22:36:34 +0000</pubDate>
-      <sparkle:version>202612082235</sparkle:version>
-      <sparkle:shortVersionString>1.0.188</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.192</title>
+      <pubDate>Wed, 09 Dec 2026 16:23:18 +0000</pubDate>
+      <sparkle:version>202612091621</sparkle:version>
+      <sparkle:shortVersionString>1.0.192</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix(host): an orphaned capture garbled the stream for 12 s after unlock</li>
+<li>fix(host): cut and learn only when the stream is really using its allowance</li>
+<li>fix(ios): flat-open layout hugs the Mac picture; bar at the top; larger default desktop</li>
+<li>fix(ios): mirror fit asks for a usable desktop, not the view's own point size</li>
+<li>feat(ios): flat-open laptop layout — the Mac runs down to the trackpad</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.188-202612082235/BetterRDP-1.0.188-202612082235.zip" type="application/octet-stream" sparkle:edSignature="m/UjnUOp/T796B9g9knF4s3eKf12quHzxk2nTKrvpN4scchcmkpRttij+TogWqTGLVq0V7UdGGxeF8V/6gt0BQ==" length="6702744" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.192-202612091621/BetterRDP-1.0.192-202612091621.zip" type="application/octet-stream" sparkle:edSignature="xUEcZaNtz4XVRtOtdO3Mx50JNKGq9NxTj8iL3DrKKqo3b+CffqW8MVNbjzN3aWQDjj5eppzDwZGTJpXMKDR4Cw==" length="6703101" />
     </item>
   </channel>
 </rss>
