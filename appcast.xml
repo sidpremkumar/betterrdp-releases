@@ -3,16 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.199</title>
-      <pubDate>Wed, 09 Dec 2026 17:02:12 +0000</pubDate>
-      <sparkle:version>202612091700</sparkle:version>
-      <sparkle:shortVersionString>1.0.199</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.200</title>
+      <pubDate>Wed, 09 Dec 2026 17:08:34 +0000</pubDate>
+      <sparkle:version>202612091707</sparkle:version>
+      <sparkle:shortVersionString>1.0.200</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix: a frozen picture could never ask for a keyframe; drain rate only from a link-limited sender</li>
-<li>feat(ios): keyboard-sized trackpad, bar between Mac and pad, hold-Cmd quick actions</li>
+<li>fix(host): 'the pipe was the limit' — refine the capacity-learning test</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.199-202612091700/BetterRDP-1.0.199-202612091700.zip" type="application/octet-stream" sparkle:edSignature="8Ta0CNRM3/mkZpVMzuSuKPow9d3YAbxZugD87vQPfd83qqNknAk0vNQ7adi36UlrN0POrtQyKt5tPMCA8qJmCA==" length="6714023" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.200-202612091707/BetterRDP-1.0.200-202612091707.zip" type="application/octet-stream" sparkle:edSignature="03jcGKCj6uJgH9ennL2FGSIUKp6oyyrhbTHMVtfzYUOsowJ0Lcoja7bbI1n2+7Ximh0ylQfAFduz/E25fYnXBw==" length="6714083" />
     </item>
   </channel>
 </rss>
