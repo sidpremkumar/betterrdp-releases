@@ -3,18 +3,16 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.192</title>
-      <pubDate>Wed, 09 Dec 2026 16:23:18 +0000</pubDate>
-      <sparkle:version>202612091621</sparkle:version>
-      <sparkle:shortVersionString>1.0.192</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.194</title>
+      <pubDate>Wed, 09 Dec 2026 16:31:09 +0000</pubDate>
+      <sparkle:version>202612091629</sparkle:version>
+      <sparkle:shortVersionString>1.0.194</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix(host): cut and learn only when the stream is really using its allowance</li>
-<li>fix(ios): flat-open layout hugs the Mac picture; bar at the top; larger default desktop</li>
-<li>fix(ios): mirror fit asks for a usable desktop, not the view's own point size</li>
-<li>feat(ios): flat-open laptop layout — the Mac runs down to the trackpad</li>
+<li>fix(host): a far path remembered as fat is not parked at the floor tier</li>
+<li>docs(paper): regenerate the simulation figure from the current controller</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.192-202612091621/BetterRDP-1.0.192-202612091621.zip" type="application/octet-stream" sparkle:edSignature="xUEcZaNtz4XVRtOtdO3Mx50JNKGq9NxTj8iL3DrKKqo3b+CffqW8MVNbjzN3aWQDjj5eppzDwZGTJpXMKDR4Cw==" length="6703101" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.194-202612091629/BetterRDP-1.0.194-202612091629.zip" type="application/octet-stream" sparkle:edSignature="OliSNGiXeAI7dgCBT2TQjK77kKYLdbX+jQnhmm1c7BVbM6uwljGX1QUa91A6KizzIr6N+fEyFlsiBt19bn6oCA==" length="6703215" />
     </item>
   </channel>
 </rss>
