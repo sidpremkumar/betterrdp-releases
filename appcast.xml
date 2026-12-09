@@ -3,16 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.196</title>
-      <pubDate>Wed, 09 Dec 2026 16:33:09 +0000</pubDate>
-      <sparkle:version>202612091632</sparkle:version>
-      <sparkle:shortVersionString>1.0.196</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.197</title>
+      <pubDate>Wed, 09 Dec 2026 16:44:54 +0000</pubDate>
+      <sparkle:version>202612091643</sparkle:version>
+      <sparkle:shortVersionString>1.0.197</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix(macos): build</li>
-<li>fix(macos): a downloaded update offers 'Restart to Update' instead of a greyed-out menu item</li>
+<li>fix(render): scroll echo never samples outside its region</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.196-202612091632/BetterRDP-1.0.196-202612091632.zip" type="application/octet-stream" sparkle:edSignature="5pn2tqciKSmS2Dj5oRyx0Fqd1x4SYwGGRCDJCucz5oKgJBefQd4FZDWHe2Z8LL1+1gT+QTaMAkpvGVHodLcyBw==" length="6711469" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.197-202612091643/BetterRDP-1.0.197-202612091643.zip" type="application/octet-stream" sparkle:edSignature="szTzy3SSlmtzvDtqCoyewhYRGckY3boJJy2bWpnbgVmnMrPImcOyd7nNUcXYoKVnhybKHLyg5ayrbKUUfAdkDA==" length="6712436" />
     </item>
   </channel>
 </rss>
