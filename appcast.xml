@@ -3,17 +3,18 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.209</title>
-      <pubDate>Wed, 09 Dec 2026 21:46:10 +0000</pubDate>
-      <sparkle:version>202612092144</sparkle:version>
-      <sparkle:shortVersionString>1.0.209</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.213</title>
+      <pubDate>Wed, 09 Dec 2026 23:30:51 +0000</pubDate>
+      <sparkle:version>202612092329</sparkle:version>
+      <sparkle:shortVersionString>1.0.213</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix(host): a stall we are not feeding no longer collapses the rate; idle probes</li>
-<li>fix(ios): the iPhone-keyboard deck takes only what the keyboard needs</li>
-<li>fix(ios): the finger left over from a scroll no longer drags the pointer</li>
+<li>feat: New/Close/Quit in the hold-⌘ menu; scroll-region tally; catalog numbers re-checked</li>
+<li>docs(paper): probe data cost from the December host logs</li>
+<li>docs(paper): bring the paper back in line with the system</li>
+<li>feat(ios): the bar remembers being hidden; laptop bar drops keyboard and drag-lock</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.209-202612092144/BetterRDP-1.0.209-202612092144.zip" type="application/octet-stream" sparkle:edSignature="8U/GcxrXPH9b3+Wkc/MdCLpND8vqP2Ehk2Nl23LEvA/fAsGqRZHuUjcEojQhralvBIv8l2JcSKQCxUlrNYKgCw==" length="6744405" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.213-202612092329/BetterRDP-1.0.213-202612092329.zip" type="application/octet-stream" sparkle:edSignature="VSGUuFNQpIePR7q8Q6mqMMFzx2gmR+C53iz+Hoo+nqAJYF/kkwunjIsqGfenvyGlKlJ+uySF4NbPKOevXAivDQ==" length="6745585" />
     </item>
   </channel>
 </rss>
