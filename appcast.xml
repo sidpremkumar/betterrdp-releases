@@ -3,16 +3,16 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.194</title>
-      <pubDate>Wed, 09 Dec 2026 16:31:09 +0000</pubDate>
-      <sparkle:version>202612091629</sparkle:version>
-      <sparkle:shortVersionString>1.0.194</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.196</title>
+      <pubDate>Wed, 09 Dec 2026 16:33:09 +0000</pubDate>
+      <sparkle:version>202612091632</sparkle:version>
+      <sparkle:shortVersionString>1.0.196</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix(host): a far path remembered as fat is not parked at the floor tier</li>
-<li>docs(paper): regenerate the simulation figure from the current controller</li>
+<li>fix(macos): build</li>
+<li>fix(macos): a downloaded update offers 'Restart to Update' instead of a greyed-out menu item</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.194-202612091629/BetterRDP-1.0.194-202612091629.zip" type="application/octet-stream" sparkle:edSignature="OliSNGiXeAI7dgCBT2TQjK77kKYLdbX+jQnhmm1c7BVbM6uwljGX1QUa91A6KizzIr6N+fEyFlsiBt19bn6oCA==" length="6703215" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.196-202612091632/BetterRDP-1.0.196-202612091632.zip" type="application/octet-stream" sparkle:edSignature="5pn2tqciKSmS2Dj5oRyx0Fqd1x4SYwGGRCDJCucz5oKgJBefQd4FZDWHe2Z8LL1+1gT+QTaMAkpvGVHodLcyBw==" length="6711469" />
     </item>
   </channel>
 </rss>
