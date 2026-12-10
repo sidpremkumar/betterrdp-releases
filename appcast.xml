@@ -3,15 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.217</title>
-      <pubDate>Thu, 10 Dec 2026 12:17:28 +0000</pubDate>
-      <sparkle:version>202612101216</sparkle:version>
-      <sparkle:shortVersionString>1.0.217</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.218</title>
+      <pubDate>Thu, 10 Dec 2026 12:27:18 +0000</pubDate>
+      <sparkle:version>202612101225</sparkle:version>
+      <sparkle:shortVersionString>1.0.218</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix(host): exact fit is built once, at the right size, on the right display</li>
+<li>feat(telemetry): the phone and the Mac viewer upload their own record to the collector</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.217-202612101216/BetterRDP-1.0.217-202612101216.zip" type="application/octet-stream" sparkle:edSignature="mm3V8ltIb22U3jmERSIOp0J1/pALRpRZUBk1pj/PuihIn0jPxaQjXY35sCq3W17jpVGY7FNqrDYsEjddJyNjCQ==" length="6837135" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.218-202612101225/BetterRDP-1.0.218-202612101225.zip" type="application/octet-stream" sparkle:edSignature="4H+xaua9tMKrrsZuRyH3qYZIBPaH3gyjd6jIW5ESTmB5ZvO6xkJllDqo31VhaK2NXF/z4bMed0xq6p5B2Mz4BA==" length="6945741" />
     </item>
   </channel>
 </rss>
