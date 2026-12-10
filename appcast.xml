@@ -3,18 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.213</title>
-      <pubDate>Wed, 09 Dec 2026 23:30:51 +0000</pubDate>
-      <sparkle:version>202612092329</sparkle:version>
-      <sparkle:shortVersionString>1.0.213</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.214</title>
+      <pubDate>Thu, 10 Dec 2026 01:56:27 +0000</pubDate>
+      <sparkle:version>202612100154</sparkle:version>
+      <sparkle:shortVersionString>1.0.214</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>feat: New/Close/Quit in the hold-⌘ menu; scroll-region tally; catalog numbers re-checked</li>
-<li>docs(paper): probe data cost from the December host logs</li>
-<li>docs(paper): bring the paper back in line with the system</li>
-<li>feat(ios): the bar remembers being hidden; laptop bar drops keyboard and drag-lock</li>
+<li>feat: direct touch — the phone's fingers reach macOS 27 as a touchscreen</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.213-202612092329/BetterRDP-1.0.213-202612092329.zip" type="application/octet-stream" sparkle:edSignature="VSGUuFNQpIePR7q8Q6mqMMFzx2gmR+C53iz+Hoo+nqAJYF/kkwunjIsqGfenvyGlKlJ+uySF4NbPKOevXAivDQ==" length="6745585" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.214-202612100154/BetterRDP-1.0.214-202612100154.zip" type="application/octet-stream" sparkle:edSignature="Egxz0jUFRaT2jAEHWLtL7rCNViTgaDrHtoqbKqvFGo77rKQgAsxR9K6fxLFE3m3UWetp12Z6/1+JrDAp86JPCw==" length="6786413" />
     </item>
   </channel>
 </rss>
