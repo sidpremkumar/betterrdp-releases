@@ -3,15 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.216</title>
-      <pubDate>Thu, 10 Dec 2026 02:57:40 +0000</pubDate>
-      <sparkle:version>202612100256</sparkle:version>
-      <sparkle:shortVersionString>1.0.216</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.217</title>
+      <pubDate>Thu, 10 Dec 2026 12:17:28 +0000</pubDate>
+      <sparkle:version>202612101216</sparkle:version>
+      <sparkle:shortVersionString>1.0.217</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix(host): exact fit survives a quick re-fit</li>
+<li>fix(host): exact fit is built once, at the right size, on the right display</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.216-202612100256/BetterRDP-1.0.216-202612100256.zip" type="application/octet-stream" sparkle:edSignature="N7ke68hAiRXSVb8RZDjUKhc7toRACZ0//igEw+7b9MwphUTulfHPz8hsgbwBU/4D9zJedixmQDuFp3kuG+LiCw==" length="6816425" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.217-202612101216/BetterRDP-1.0.217-202612101216.zip" type="application/octet-stream" sparkle:edSignature="mm3V8ltIb22U3jmERSIOp0J1/pALRpRZUBk1pj/PuihIn0jPxaQjXY35sCq3W17jpVGY7FNqrDYsEjddJyNjCQ==" length="6837135" />
     </item>
   </channel>
 </rss>
