@@ -3,15 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.219</title>
-      <pubDate>Thu, 10 Dec 2026 12:33:27 +0000</pubDate>
-      <sparkle:version>202612101231</sparkle:version>
-      <sparkle:shortVersionString>1.0.219</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.220</title>
+      <pubDate>Thu, 10 Dec 2026 14:18:15 +0000</pubDate>
+      <sparkle:version>202612101416</sparkle:version>
+      <sparkle:shortVersionString>1.0.220</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix: no display left up for nobody; the Mac app shows a stop or start at once</li>
+<li>perf: connect a second or two sooner</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.219-202612101231/BetterRDP-1.0.219-202612101231.zip" type="application/octet-stream" sparkle:edSignature="QcMkhz4GoaWVh+is/mGuFV6KnshyWMCqnk7rjJYvfFXvvI0tH3n0+cnbFgXxpDXe9/TWfShzbkCtGaciGtkFBg==" length="6952187" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.220-202612101416/BetterRDP-1.0.220-202612101416.zip" type="application/octet-stream" sparkle:edSignature="4swJ8kwwBq5lEzIvLA2ozq/5YGTOA+//h+U3yoGzQFYI7lfUwVUFyXDm0syfKLCr0uGYB86eyZ5Mv79AJAu5Cw==" length="6951035" />
     </item>
   </channel>
 </rss>
