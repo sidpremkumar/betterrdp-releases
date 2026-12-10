@@ -3,15 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.215</title>
-      <pubDate>Thu, 10 Dec 2026 02:25:10 +0000</pubDate>
-      <sparkle:version>202612100223</sparkle:version>
-      <sparkle:shortVersionString>1.0.215</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.216</title>
+      <pubDate>Thu, 10 Dec 2026 02:57:40 +0000</pubDate>
+      <sparkle:version>202612100256</sparkle:version>
+      <sparkle:shortVersionString>1.0.216</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>feat: the Mac's real pointer on the phone; the touchscreen exists only while touching</li>
+<li>fix(host): exact fit survives a quick re-fit</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.215-202612100223/BetterRDP-1.0.215-202612100223.zip" type="application/octet-stream" sparkle:edSignature="Iv+e3JgHG6AwS6V8v4H6kb00t4Xb0bteEgcpYV8DtiLkuRQXJ/AQDZQssoaPSNU881TXszpR9RDpW0s3CVjJAg==" length="6811895" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.216-202612100256/BetterRDP-1.0.216-202612100256.zip" type="application/octet-stream" sparkle:edSignature="N7ke68hAiRXSVb8RZDjUKhc7toRACZ0//igEw+7b9MwphUTulfHPz8hsgbwBU/4D9zJedixmQDuFp3kuG+LiCw==" length="6816425" />
     </item>
   </channel>
 </rss>
