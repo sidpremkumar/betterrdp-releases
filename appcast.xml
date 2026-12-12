@@ -3,15 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.230</title>
-      <pubDate>Sat, 12 Dec 2026 01:22:08 +0000</pubDate>
-      <sparkle:version>202612120120</sparkle:version>
-      <sparkle:shortVersionString>1.0.230</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.231</title>
+      <pubDate>Sat, 12 Dec 2026 01:30:10 +0000</pubDate>
+      <sparkle:version>202612120128</sparkle:version>
+      <sparkle:shortVersionString>1.0.231</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix: retransmission of a large frame no longer floods the link</li>
+<li>fix(host): one server per Mac — a new serve ends the others, and none outlives its parent</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.230-202612120120/BetterRDP-1.0.230-202612120120.zip" type="application/octet-stream" sparkle:edSignature="Rahhb0sAhNbzKniEUSJKndoCUDRnI1IzMk3G/u2Q5nr+FzZnX3DNMO7fuoereusjzSIH6ZeYI60ZC3tlliGkAQ==" length="6961698" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.231-202612120128/BetterRDP-1.0.231-202612120128.zip" type="application/octet-stream" sparkle:edSignature="AEMpBbi5rfrtSUK4IbcUbhS2ste2d5FAhvKoWckCIZpkyVkLideHfYujLwq8Vq36Vmm1sRiK2cCRlvAFRjW2Cw==" length="6967534" />
     </item>
   </channel>
 </rss>
