@@ -3,21 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.229</title>
-      <pubDate>Sat, 12 Dec 2026 00:59:48 +0000</pubDate>
-      <sparkle:version>202612120058</sparkle:version>
-      <sparkle:shortVersionString>1.0.229</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.230</title>
+      <pubDate>Sat, 12 Dec 2026 01:22:08 +0000</pubDate>
+      <sparkle:version>202612120120</sparkle:version>
+      <sparkle:shortVersionString>1.0.230</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix: a frame may be more than 255 datagrams; scroll preview starts off for everyone</li>
-<li>fix(ios): scroll preview ignores a region as large as its window</li>
-<li>paper: first device ablation (Wi-Fi) — two failures reproduced, two guards idle, probes steadier not faster</li>
-<li>bench: drive the installed app (it holds the screen recording grant); keep the phone awake on a charger</li>
-<li>fix: split-keyboard layout only slides the Mac up when the field would be covered</li>
-<li>docs(paper): the comparison is against Jump Desktop only</li>
-<li>docs(paper): two more days — eight catalog entries, connect-time anatomy, client-side telemetry</li>
+<li>fix: retransmission of a large frame no longer floods the link</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.229-202612120058/BetterRDP-1.0.229-202612120058.zip" type="application/octet-stream" sparkle:edSignature="8H6PHjSoIVURWmCmjkG35ixuupyj5uVnswiQ9JmAMYfPDPRPd2kVAw/kyC8NQrtfVzV4CbAqsTYvdE55FJIlCg==" length="6960649" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.230-202612120120/BetterRDP-1.0.230-202612120120.zip" type="application/octet-stream" sparkle:edSignature="Rahhb0sAhNbzKniEUSJKndoCUDRnI1IzMk3G/u2Q5nr+FzZnX3DNMO7fuoereusjzSIH6ZeYI60ZC3tlliGkAQ==" length="6961698" />
     </item>
   </channel>
 </rss>
