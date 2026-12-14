@@ -3,15 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.241</title>
-      <pubDate>Mon, 14 Dec 2026 14:09:19 +0000</pubDate>
-      <sparkle:version>202612141408</sparkle:version>
-      <sparkle:shortVersionString>1.0.241</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.242</title>
+      <pubDate>Mon, 14 Dec 2026 14:12:26 +0000</pubDate>
+      <sparkle:version>202612141410</sparkle:version>
+      <sparkle:shortVersionString>1.0.242</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>feat(mac viewer): ⌘W goes to the remote Mac too</li>
+<li>fix: a forwarded ⌘ chord no longer leaves ⌘ on for the clicks after it</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.241-202612141408/BetterRDP-1.0.241-202612141408.zip" type="application/octet-stream" sparkle:edSignature="WQX9CRGULJW0j/S7XLs1rgd0KJC6V3O0AewDozpdV3KR5n0s3aBawpXJi7aY+OTLELq2YmV9sFwaqH09tH7ZAA==" length="7002281" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.242-202612141410/BetterRDP-1.0.242-202612141410.zip" type="application/octet-stream" sparkle:edSignature="NkUT08FIMWexwbN1MvD89nKiOfzOQNs+WkYZFCXJOL2mrUDLzqIQnPks5pozqOntjXUmRV5AwSAEPgAJdVW5BA==" length="7002138" />
     </item>
   </channel>
 </rss>
