@@ -3,15 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.243</title>
-      <pubDate>Mon, 14 Dec 2026 14:49:34 +0000</pubDate>
-      <sparkle:version>202612141447</sparkle:version>
-      <sparkle:shortVersionString>1.0.243</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.244</title>
+      <pubDate>Mon, 14 Dec 2026 16:28:03 +0000</pubDate>
+      <sparkle:version>202612141626</sparkle:version>
+      <sparkle:shortVersionString>1.0.244</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>perf: the playout buffer's cap follows the path</li>
+<li>fix(mac viewer): a modifier cannot stay down on the remote Mac after the finger is off it</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.243-202612141447/BetterRDP-1.0.243-202612141447.zip" type="application/octet-stream" sparkle:edSignature="pexP0qzdIXfOPBpjF1lqPpsz8QSWW9Q8dI43GQb+/kx90JKi+2/xoyuYRlQDPO1l2qX4uAm6KVLYmxou/yxMDg==" length="7004114" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.244-202612141626/BetterRDP-1.0.244-202612141626.zip" type="application/octet-stream" sparkle:edSignature="VxXWk+tXzBVKF7CzCdHdjFwrUushYJgit+JtxWDoysSL0eDqaGMWw+xhw5lVGEqh8idMofJ7M9/0NGTpikAmBg==" length="7004560" />
     </item>
   </channel>
 </rss>
