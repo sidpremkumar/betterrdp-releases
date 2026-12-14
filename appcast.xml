@@ -3,15 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.244</title>
-      <pubDate>Mon, 14 Dec 2026 16:28:03 +0000</pubDate>
-      <sparkle:version>202612141626</sparkle:version>
-      <sparkle:shortVersionString>1.0.244</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.245</title>
+      <pubDate>Mon, 14 Dec 2026 18:06:31 +0000</pubDate>
+      <sparkle:version>202612141805</sparkle:version>
+      <sparkle:shortVersionString>1.0.245</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix(mac viewer): a modifier cannot stay down on the remote Mac after the finger is off it</li>
+<li>fix(mac viewer): leaving the session window lets go of every held modifier and button</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.244-202612141626/BetterRDP-1.0.244-202612141626.zip" type="application/octet-stream" sparkle:edSignature="VxXWk+tXzBVKF7CzCdHdjFwrUushYJgit+JtxWDoysSL0eDqaGMWw+xhw5lVGEqh8idMofJ7M9/0NGTpikAmBg==" length="7004560" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.245-202612141805/BetterRDP-1.0.245-202612141805.zip" type="application/octet-stream" sparkle:edSignature="KgkfVz7TUZUkol/R0p/LEBPHWTG9TbVBtWFRCeFyLJxJLhml8IvnQKu43BqJPEHV+hfpdAXMPsf9OtnDwyyBAg==" length="7004738" />
     </item>
   </channel>
 </rss>
