@@ -3,15 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.234</title>
-      <pubDate>Sun, 13 Dec 2026 20:12:43 +0000</pubDate>
-      <sparkle:version>202612132011</sparkle:version>
-      <sparkle:shortVersionString>1.0.234</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.235</title>
+      <pubDate>Mon, 14 Dec 2026 13:13:43 +0000</pubDate>
+      <sparkle:version>202612141303</sparkle:version>
+      <sparkle:shortVersionString>1.0.235</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix(mac viewer): input leaves without waiting for the main thread; the viewer measures its own delays</li>
+<li>fix: a keyframe's late parity no longer resets the stream; system shortcuts go to the remote Mac</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.234-202612132011/BetterRDP-1.0.234-202612132011.zip" type="application/octet-stream" sparkle:edSignature="q5xCkt0Vf/OA8NpTGC7D+5vFT3+tvtakjBs3qiFhmL+KW6NnLZfxJbDbmW3sP2X0Z5afJBvFrDyEWwxrDmB8BA==" length="6978381" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.235-202612141303/BetterRDP-1.0.235-202612141303.zip" type="application/octet-stream" sparkle:edSignature="jiL4XJfXY4Hp9u9sGgwseWYl/3UcpgQS/GZMvQL/hpcd5VQC7DRGCK65xKnOsdHN/+QYvw/TestzppecGgjfAQ==" length="6997479" />
     </item>
   </channel>
 </rss>
