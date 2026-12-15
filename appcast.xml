@@ -3,15 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.252</title>
-      <pubDate>Tue, 15 Dec 2026 16:15:21 +0000</pubDate>
-      <sparkle:version>202612151613</sparkle:version>
-      <sparkle:shortVersionString>1.0.252</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.253</title>
+      <pubDate>Tue, 15 Dec 2026 16:25:18 +0000</pubDate>
+      <sparkle:version>202612151623</sparkle:version>
+      <sparkle:shortVersionString>1.0.253</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix(host): the virtual display is 60 Hz again — 120 Hz modes broke exact fit</li>
+<li>fix(host): wake the Mac's screen before creating a virtual display</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.252-202612151613/BetterRDP-1.0.252-202612151613.zip" type="application/octet-stream" sparkle:edSignature="zS/O7mnon7rCEcRtaRV1KZL1FINtYd2rI5+856JPx+MkkmSxaQ1KpEqBwEc4a+pmmUfj9Zr7Cp/O+wy5+FJjDQ==" length="7041605" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.253-202612151623/BetterRDP-1.0.253-202612151623.zip" type="application/octet-stream" sparkle:edSignature="zQcjflNjHa+p1ZlaIX6U+w6G2qWCsvkS6DBcPFE/zz8NmbekwrzLMeTtqkYwfH8OjM/d/V+0hfQMftpTm06/BA==" length="7042115" />
     </item>
   </channel>
 </rss>
