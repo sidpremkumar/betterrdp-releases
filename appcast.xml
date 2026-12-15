@@ -3,15 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.247</title>
-      <pubDate>Tue, 15 Dec 2026 11:54:10 +0000</pubDate>
-      <sparkle:version>202612151151</sparkle:version>
-      <sparkle:shortVersionString>1.0.247</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.248</title>
+      <pubDate>Tue, 15 Dec 2026 12:08:01 +0000</pubDate>
+      <sparkle:version>202612151205</sparkle:version>
+      <sparkle:shortVersionString>1.0.248</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix(host): input no longer waits on the window server, and the sender no longer waits on input</li>
+<li>fix(mac): look for a newer build right after launch</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.247-202612151151/BetterRDP-1.0.247-202612151151.zip" type="application/octet-stream" sparkle:edSignature="5el/vmeIJxmf9vMlKT0HgQokfSK4FW+YN5bu3Q+SBr+PH3s8rN22RoShADozE/4jQLB9tPxUK53q9DexK0AuCw==" length="7019532" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.248-202612151205/BetterRDP-1.0.248-202612151205.zip" type="application/octet-stream" sparkle:edSignature="Ay7z/N1xZuSsfEUqVhdhrzXUurMV7EyFVEt/U/65JxNmre814mN76/o9hZFhipOYLs0jdZi9x7HK6Pbvmzw+AQ==" length="7021541" />
     </item>
   </channel>
 </rss>
