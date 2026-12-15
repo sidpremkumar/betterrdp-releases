@@ -3,15 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.245</title>
-      <pubDate>Mon, 14 Dec 2026 18:06:31 +0000</pubDate>
-      <sparkle:version>202612141805</sparkle:version>
-      <sparkle:shortVersionString>1.0.245</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.246</title>
+      <pubDate>Tue, 15 Dec 2026 00:44:20 +0000</pubDate>
+      <sparkle:version>202612150042</sparkle:version>
+      <sparkle:shortVersionString>1.0.246</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix(mac viewer): leaving the session window lets go of every held modifier and button</li>
+<li>fix: one viewer at a time — a displaced device's automatic reattach no longer steals the session back</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.245-202612141805/BetterRDP-1.0.245-202612141805.zip" type="application/octet-stream" sparkle:edSignature="KgkfVz7TUZUkol/R0p/LEBPHWTG9TbVBtWFRCeFyLJxJLhml8IvnQKu43BqJPEHV+hfpdAXMPsf9OtnDwyyBAg==" length="7004738" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.246-202612150042/BetterRDP-1.0.246-202612150042.zip" type="application/octet-stream" sparkle:edSignature="kxwCrMrBgO5YasxqViuDpt8SI25k4Ex2ya71eNRaDCybYtmDBVBKdIruOJ+NmDgOv7ZB++0mTl1D2rt/MuS2AQ==" length="7012095" />
     </item>
   </channel>
 </rss>
