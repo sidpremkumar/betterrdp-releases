@@ -3,15 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.256</title>
-      <pubDate>Thu, 17 Dec 2026 17:18:17 +0000</pubDate>
-      <sparkle:version>202612171716</sparkle:version>
-      <sparkle:shortVersionString>1.0.256</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.257</title>
+      <pubDate>Thu, 17 Dec 2026 17:29:53 +0000</pubDate>
+      <sparkle:version>202612171727</sparkle:version>
+      <sparkle:shortVersionString>1.0.257</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>feat(host): capture drops to 15 fps when nobody is touching the viewer and only a sliver of the screen is redrawing</li>
+<li>fix(host): the quiet throttle judges by frame size, and names what is redrawing</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.256-202612171716/BetterRDP-1.0.256-202612171716.zip" type="application/octet-stream" sparkle:edSignature="AM7q7uqAXwqA8zxHdrgtI5JoPhE0KokeluI9+GGICD0RaZfvB4/HzJtq4JHmTqHsI96THi0WsUYI4Uv4NUa/Aw==" length="7050268" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.257-202612171727/BetterRDP-1.0.257-202612171727.zip" type="application/octet-stream" sparkle:edSignature="a2CRP9Rrd23liHccWDEQh9zl17lzVCdfQWrH8yLtdnuSY2LxjBBgUpN0O/q22GoFq6k/Q4TgaE5LmsigPb4PDA==" length="7054357" />
     </item>
   </channel>
 </rss>
