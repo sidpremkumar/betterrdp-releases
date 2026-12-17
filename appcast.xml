@@ -3,15 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.254</title>
-      <pubDate>Thu, 17 Dec 2026 14:02:57 +0000</pubDate>
-      <sparkle:version>202612171400</sparkle:version>
-      <sparkle:shortVersionString>1.0.254</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.255</title>
+      <pubDate>Thu, 17 Dec 2026 14:23:36 +0000</pubDate>
+      <sparkle:version>202612171421</sparkle:version>
+      <sparkle:shortVersionString>1.0.255</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix(host): injected mouse moves and drags say how far the mouse moved</li>
+<li>fix(host): the click trace reads window order from the window server</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.254-202612171400/BetterRDP-1.0.254-202612171400.zip" type="application/octet-stream" sparkle:edSignature="wBR2ohlly3V8ReWZWS4N479GJ9uHZEBcyAXU0hgWINuyWk6sncnFv557oxiN/iRhkMkFWFopZnDo9UyY6tZrAQ==" length="7042155" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.255-202612171421/BetterRDP-1.0.255-202612171421.zip" type="application/octet-stream" sparkle:edSignature="EQoVhhX3rKMQAhbMPNNvkzhIDDylfyhBpS+1UEBlC2NcU5j6P+j9zrh+JakF2wQDlPYfkIK9zkkk9s7Iv/CGDQ==" length="7042452" />
     </item>
   </channel>
 </rss>
