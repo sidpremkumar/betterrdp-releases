@@ -3,15 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.257</title>
-      <pubDate>Thu, 17 Dec 2026 17:29:53 +0000</pubDate>
-      <sparkle:version>202612171727</sparkle:version>
-      <sparkle:shortVersionString>1.0.257</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.258</title>
+      <pubDate>Sat, 19 Dec 2026 18:51:52 +0000</pubDate>
+      <sparkle:version>202612191850</sparkle:version>
+      <sparkle:shortVersionString>1.0.258</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix(host): the quiet throttle judges by frame size, and names what is redrawing</li>
+<li>fix(host): a press that drifts a point or two is still a click</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.257-202612171727/BetterRDP-1.0.257-202612171727.zip" type="application/octet-stream" sparkle:edSignature="a2CRP9Rrd23liHccWDEQh9zl17lzVCdfQWrH8yLtdnuSY2LxjBBgUpN0O/q22GoFq6k/Q4TgaE5LmsigPb4PDA==" length="7054357" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.258-202612191850/BetterRDP-1.0.258-202612191850.zip" type="application/octet-stream" sparkle:edSignature="mUtAxeW8DhA9wjJMuKb//SHcpLsOQDPUOj4hL8whPI6i/gKpo+efQYO7fhd51lagRP9JwGzNpHwntjdOVAL8DQ==" length="7055990" />
     </item>
   </channel>
 </rss>
