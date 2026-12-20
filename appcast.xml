@@ -3,16 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.260</title>
-      <pubDate>Sun, 20 Dec 2026 19:27:10 +0000</pubDate>
-      <sparkle:version>202612201925</sparkle:version>
-      <sparkle:shortVersionString>1.0.260</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.261</title>
+      <pubDate>Sun, 20 Dec 2026 20:04:41 +0000</pubDate>
+      <sparkle:version>202612202003</sparkle:version>
+      <sparkle:shortVersionString>1.0.261</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix: a bad Wi-Fi patch no longer feeds itself</li>
-<li>paper: four December catalog entries (62 total), the 60 fps and host-load limitations</li>
+<li>feat(mac viewer): Touch ID unlocks the remote Mac's lock screen</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.260-202612201925/BetterRDP-1.0.260-202612201925.zip" type="application/octet-stream" sparkle:edSignature="TQ+jACH9C2jJqtsjS0SOzsYAIp5ICaWSZB9lr9aw/Zq3jCz991kXR0agIjIfNHxakAFedZDT2AwAHUnuRxtSAg==" length="7056515" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.261-202612202003/BetterRDP-1.0.261-202612202003.zip" type="application/octet-stream" sparkle:edSignature="+69MBrITFqXdDL8QQ+lQb/cbAMTBljQ3JsxnpDnGjWxlJGyg4Tpp+WA69jp8ad1DFvTznuhrVAo/NkK+CcPzDg==" length="7121938" />
     </item>
   </channel>
 </rss>
