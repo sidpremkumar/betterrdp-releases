@@ -3,15 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.261</title>
-      <pubDate>Sun, 20 Dec 2026 20:04:41 +0000</pubDate>
-      <sparkle:version>202612202003</sparkle:version>
-      <sparkle:shortVersionString>1.0.261</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.262</title>
+      <pubDate>Mon, 21 Dec 2026 15:44:08 +0000</pubDate>
+      <sparkle:version>202612211542</sparkle:version>
+      <sparkle:shortVersionString>1.0.262</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>feat(mac viewer): Touch ID unlocks the remote Mac's lock screen</li>
+<li>fix: a displaced viewer is told so and stops redialling</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.261-202612202003/BetterRDP-1.0.261-202612202003.zip" type="application/octet-stream" sparkle:edSignature="+69MBrITFqXdDL8QQ+lQb/cbAMTBljQ3JsxnpDnGjWxlJGyg4Tpp+WA69jp8ad1DFvTznuhrVAo/NkK+CcPzDg==" length="7121938" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.262-202612211542/BetterRDP-1.0.262-202612211542.zip" type="application/octet-stream" sparkle:edSignature="fmihxCVgx6E8uat+TXmxY3QyvnD7Yts6AomM6wxTfkgyc8YNd3OGKwdL4GBTkKy3g1L5y4VuZH8CMDXGMGtFAQ==" length="7130491" />
     </item>
   </channel>
 </rss>
