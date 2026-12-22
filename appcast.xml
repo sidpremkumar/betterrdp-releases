@@ -3,15 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.262</title>
-      <pubDate>Mon, 21 Dec 2026 15:44:08 +0000</pubDate>
-      <sparkle:version>202612211542</sparkle:version>
-      <sparkle:shortVersionString>1.0.262</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.263</title>
+      <pubDate>Tue, 22 Dec 2026 15:23:58 +0000</pubDate>
+      <sparkle:version>202612221521</sparkle:version>
+      <sparkle:shortVersionString>1.0.263</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix: a displaced viewer is told so and stops redialling</li>
+<li>fix(host): the public address is asked again, and over the physical interface</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.262-202612211542/BetterRDP-1.0.262-202612211542.zip" type="application/octet-stream" sparkle:edSignature="fmihxCVgx6E8uat+TXmxY3QyvnD7Yts6AomM6wxTfkgyc8YNd3OGKwdL4GBTkKy3g1L5y4VuZH8CMDXGMGtFAQ==" length="7130491" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.263-202612221521/BetterRDP-1.0.263-202612221521.zip" type="application/octet-stream" sparkle:edSignature="zFian7xRmDiDM3LTQqcGqmsIpxuUTcgNPoA+AmjzvThSCHxolP60aE9jAIeUF/+fyh+ExzCkngx+0D8WQQN6BQ==" length="7133956" />
     </item>
   </channel>
 </rss>
