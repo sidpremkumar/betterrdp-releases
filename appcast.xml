@@ -3,15 +3,19 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.263</title>
-      <pubDate>Tue, 22 Dec 2026 15:23:58 +0000</pubDate>
-      <sparkle:version>202612221521</sparkle:version>
-      <sparkle:shortVersionString>1.0.263</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.268</title>
+      <pubDate>Wed, 23 Dec 2026 17:12:30 +0000</pubDate>
+      <sparkle:version>202612231710</sparkle:version>
+      <sparkle:shortVersionString>1.0.268</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix(host): the public address is asked again, and over the physical interface</li>
+<li>fix(release): scripts run under the system bash, whose here-documents cannot stall</li>
+<li>fix(release): the signing-identity check is matched in the shell, so it cannot stall</li>
+<li>fix(release): the signing-identity check no longer fails on a long keychain list</li>
+<li>feat: hole punching — both ends send, so a direct path forms behind ordinary routers</li>
+<li>fix(host): a capture call that never returns no longer stops the serve loop</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.263-202612221521/BetterRDP-1.0.263-202612221521.zip" type="application/octet-stream" sparkle:edSignature="zFian7xRmDiDM3LTQqcGqmsIpxuUTcgNPoA+AmjzvThSCHxolP60aE9jAIeUF/+fyh+ExzCkngx+0D8WQQN6BQ==" length="7133956" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.268-202612231710/BetterRDP-1.0.268-202612231710.zip" type="application/octet-stream" sparkle:edSignature="YYsDrTQLsd25DRfK/HQUKo4abvTtHH6j8TsCvdrqbqy+aLOAS0ndl+P71Ino1/CqXpqFtiFDYrsYk5chRGg1DQ==" length="7169951" />
     </item>
   </channel>
 </rss>
