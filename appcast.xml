@@ -3,15 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.271</title>
-      <pubDate>Wed, 23 Dec 2026 21:15:25 +0000</pubDate>
-      <sparkle:version>202612232113</sparkle:version>
-      <sparkle:shortVersionString>1.0.271</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.272</title>
+      <pubDate>Wed, 23 Dec 2026 22:18:11 +0000</pubDate>
+      <sparkle:version>202612232215</sparkle:version>
+      <sparkle:shortVersionString>1.0.272</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix: the punch lets the viewer's packet reach its router first, and falls back to a search</li>
+<li>fix(host): a punch search ends only on the viewer's own probe, and punch flows say what arrived</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.271-202612232113/BetterRDP-1.0.271-202612232113.zip" type="application/octet-stream" sparkle:edSignature="Bmr1JFMaBuuV34whl8d09UeJxWbSGIcujqlI8iYoQr3EaNDedcwpPFwk6OA4NiYkan95WEN5UZJN/CfQi0FsAA==" length="7194719" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.272-202612232215/BetterRDP-1.0.272-202612232215.zip" type="application/octet-stream" sparkle:edSignature="4RZVMkafgQJw78n/oZwxTTK8RICe5enoCxds57U0rEaArJskxm8Mji2t8lxr1D+drx4yjWLuOeiN+RrYwAMEBg==" length="7195692" />
     </item>
   </channel>
 </rss>
