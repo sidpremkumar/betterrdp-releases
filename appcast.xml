@@ -3,15 +3,16 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.272</title>
-      <pubDate>Wed, 23 Dec 2026 22:18:11 +0000</pubDate>
-      <sparkle:version>202612232215</sparkle:version>
-      <sparkle:shortVersionString>1.0.272</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.274</title>
+      <pubDate>Thu, 24 Dec 2026 16:51:11 +0000</pubDate>
+      <sparkle:version>202612241647</sparkle:version>
+      <sparkle:shortVersionString>1.0.274</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix(host): a punch search ends only on the viewer's own probe, and punch flows say what arrived</li>
+<li>fix(host): moving to a direct path no longer costs the stream its rate</li>
+<li>paper: seven late-December catalog entries (69 total), first-picture distribution, no direct path off the LAN</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.272-202612232215/BetterRDP-1.0.272-202612232215.zip" type="application/octet-stream" sparkle:edSignature="4RZVMkafgQJw78n/oZwxTTK8RICe5enoCxds57U0rEaArJskxm8Mji2t8lxr1D+drx4yjWLuOeiN+RrYwAMEBg==" length="7195692" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.274-202612241647/BetterRDP-1.0.274-202612241647.zip" type="application/octet-stream" sparkle:edSignature="41tnLe2KTmxT6VcHyzY7ZrNnUahMsNrQY2HSo9RcqYsH2gAriwWi+jD1hW7XgVToj1wu226JpHTMawB9arwQAg==" length="7196494" />
     </item>
   </channel>
 </rss>
