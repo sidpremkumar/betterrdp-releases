@@ -3,16 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.274</title>
-      <pubDate>Thu, 24 Dec 2026 16:51:11 +0000</pubDate>
-      <sparkle:version>202612241647</sparkle:version>
-      <sparkle:shortVersionString>1.0.274</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.275</title>
+      <pubDate>Thu, 24 Dec 2026 20:17:30 +0000</pubDate>
+      <sparkle:version>202612242015</sparkle:version>
+      <sparkle:shortVersionString>1.0.275</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix(host): moving to a direct path no longer costs the stream its rate</li>
-<li>paper: seven late-December catalog entries (69 total), first-picture distribution, no direct path off the LAN</li>
+<li>fix: the many-socket punch search is switched off; the punch answer no longer queues</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.274-202612241647/BetterRDP-1.0.274-202612241647.zip" type="application/octet-stream" sparkle:edSignature="41tnLe2KTmxT6VcHyzY7ZrNnUahMsNrQY2HSo9RcqYsH2gAriwWi+jD1hW7XgVToj1wu226JpHTMawB9arwQAg==" length="7196494" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.275-202612242015/BetterRDP-1.0.275-202612242015.zip" type="application/octet-stream" sparkle:edSignature="Nj7jPp7NyisFpUZ5aHs/FAsGhcFuIKVjiuLtZcUbD9HnMGIR9+S6BtsN9N9UkWZSDGr3SbZcgCsI9Jcq7EaPAQ==" length="7198425" />
     </item>
   </channel>
 </rss>
