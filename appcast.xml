@@ -3,17 +3,20 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.281</title>
-      <pubDate>Fri, 25 Dec 2026 19:00:30 +0000</pubDate>
-      <sparkle:version>202612251858</sparkle:version>
-      <sparkle:shortVersionString>1.0.281</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.287</title>
+      <pubDate>Fri, 25 Dec 2026 21:03:37 +0000</pubDate>
+      <sparkle:version>202612252101</sparkle:version>
+      <sparkle:shortVersionString>1.0.287</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix(host): a path that delivers far less than is sent has its rate cut to what arrives</li>
-<li>paper: related work searched and the Citrix comparison corrected; four late catalog rows fixed against the logs; TODO.md</li>
-<li>paper: hole punching resolved and its three aftermaths (73 entries); direct paths off the LAN are two days old</li>
+<li>feat(mac viewer): draws the host's focused-window stream</li>
+<li>paper: rebuilt PDF</li>
+<li>paper: eleven catalog numbers corrected against the logs; a plain-language explainer</li>
+<li>paper: bibliography checked entry by entry, eight corrected</li>
+<li>paper: evaluation rescoped to what was measured; handover from field logs; blind second classification; both Citrix patents; 74 entries</li>
+<li>paper: note the 12-25 catalog entry still to write</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.281-202612251858/BetterRDP-1.0.281-202612251858.zip" type="application/octet-stream" sparkle:edSignature="2fmxj3KGytbxrFPz7OJW2nomytKsKUs10NRcBzjZaMYlyNEYwabkjyMyv0TkR/jOLFhGhbdo/V19d0rNl478Dw==" length="8174542" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.287-202612252101/BetterRDP-1.0.287-202612252101.zip" type="application/octet-stream" sparkle:edSignature="ckdYXVmvIsesHWPo8rL1s5x0Ee5OB+MwhyXUyWTST4Wj5cElOaEURUDIq54g+9iwZd5OO1b5KISjBYENlc3VAw==" length="8175514" />
     </item>
   </channel>
 </rss>
