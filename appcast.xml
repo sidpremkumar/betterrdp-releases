@@ -3,15 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.290</title>
-      <pubDate>Fri, 25 Dec 2026 21:42:31 +0000</pubDate>
-      <sparkle:version>202612252140</sparkle:version>
-      <sparkle:shortVersionString>1.0.290</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.291</title>
+      <pubDate>Fri, 25 Dec 2026 22:07:38 +0000</pubDate>
+      <sparkle:version>202612252205</sparkle:version>
+      <sparkle:shortVersionString>1.0.291</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>feat(host): a still screen becomes sharp; typed letters are not dropped on slow links</li>
+<li>fix(host): one Wi-Fi freeze no longer drops the picture to half resolution</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.290-202612252140/BetterRDP-1.0.290-202612252140.zip" type="application/octet-stream" sparkle:edSignature="3gkG/ste3IdWcpbsuqJFlQfShUhecTGVkv3l8/kDl6lvWZ7PC0V69xeWqzU+mTeX9psYwY86mcHnP78ZSE7LAA==" length="8242346" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.291-202612252205/BetterRDP-1.0.291-202612252205.zip" type="application/octet-stream" sparkle:edSignature="c9p2rtIJ7SADf5NLQlhISW8FTkUCdqYn3Yc5+u9Xu2XToZnHAnxjdqXwOyWFNlMMa7OERuu2ej5WqUB2FprdAw==" length="8242711" />
     </item>
   </channel>
 </rss>
