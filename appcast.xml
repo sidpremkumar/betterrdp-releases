@@ -3,15 +3,17 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.278</title>
-      <pubDate>Fri, 25 Dec 2026 09:16:40 +0000</pubDate>
-      <sparkle:version>202612250915</sparkle:version>
-      <sparkle:shortVersionString>1.0.278</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.281</title>
+      <pubDate>Fri, 25 Dec 2026 19:00:30 +0000</pubDate>
+      <sparkle:version>202612251858</sparkle:version>
+      <sparkle:shortVersionString>1.0.281</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix(mac): the app icon fills its shape</li>
+<li>fix(host): a path that delivers far less than is sent has its rate cut to what arrives</li>
+<li>paper: related work searched and the Citrix comparison corrected; four late catalog rows fixed against the logs; TODO.md</li>
+<li>paper: hole punching resolved and its three aftermaths (73 entries); direct paths off the LAN are two days old</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.278-202612250915/BetterRDP-1.0.278-202612250915.zip" type="application/octet-stream" sparkle:edSignature="aZMbuats/77s5jffV3m+0Mb6t7WQKvlWkm/G4RKpR4RijVs/qeYsKzvgnPYsF3p0ceCHkOGnQ0/iQ01WXeDcBg==" length="8170680" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.281-202612251858/BetterRDP-1.0.281-202612251858.zip" type="application/octet-stream" sparkle:edSignature="2fmxj3KGytbxrFPz7OJW2nomytKsKUs10NRcBzjZaMYlyNEYwabkjyMyv0TkR/jOLFhGhbdo/V19d0rNl478Dw==" length="8174542" />
     </item>
   </channel>
 </rss>
