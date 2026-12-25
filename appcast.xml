@@ -3,20 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.287</title>
-      <pubDate>Fri, 25 Dec 2026 21:03:37 +0000</pubDate>
-      <sparkle:version>202612252101</sparkle:version>
-      <sparkle:shortVersionString>1.0.287</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.288</title>
+      <pubDate>Fri, 25 Dec 2026 21:23:42 +0000</pubDate>
+      <sparkle:version>202612252121</sparkle:version>
+      <sparkle:shortVersionString>1.0.288</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>feat(mac viewer): draws the host's focused-window stream</li>
-<li>paper: rebuilt PDF</li>
-<li>paper: eleven catalog numbers corrected against the logs; a plain-language explainer</li>
-<li>paper: bibliography checked entry by entry, eight corrected</li>
-<li>paper: evaluation rescoped to what was measured; handover from field logs; blind second classification; both Citrix patents; 74 entries</li>
-<li>paper: note the 12-25 catalog entry still to write</li>
+<li>fix(host): exact fit works on every connect, not just the first after a restart</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.287-202612252101/BetterRDP-1.0.287-202612252101.zip" type="application/octet-stream" sparkle:edSignature="ckdYXVmvIsesHWPo8rL1s5x0Ee5OB+MwhyXUyWTST4Wj5cElOaEURUDIq54g+9iwZd5OO1b5KISjBYENlc3VAw==" length="8175514" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.288-202612252121/BetterRDP-1.0.288-202612252121.zip" type="application/octet-stream" sparkle:edSignature="S/sdEqI09UHkbWI6t5q8egfaECPrO4IB8La2C3onM1gVwqQMhTF5l3cgPkY6POdkW+W5h7eLq1LYLkxCbsaXCg==" length="8186328" />
     </item>
   </channel>
 </rss>
