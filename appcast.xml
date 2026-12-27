@@ -3,16 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.294</title>
-      <pubDate>Sat, 26 Dec 2026 19:01:32 +0000</pubDate>
-      <sparkle:version>202612261859</sparkle:version>
-      <sparkle:shortVersionString>1.0.294</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.295</title>
+      <pubDate>Sun, 27 Dec 2026 12:53:22 +0000</pubDate>
+      <sparkle:version>202612271251</sparkle:version>
+      <sparkle:shortVersionString>1.0.295</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>feat: sound button on the iPhone bar; settings kept for each Mac</li>
-<li>paper: input-to-picture times, refining a still screen, focused window and sound; setup and availability filled in</li>
+<li>feat: stays usable on lossy and slow links</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.294-202612261859/BetterRDP-1.0.294-202612261859.zip" type="application/octet-stream" sparkle:edSignature="uXIVbFWMMrg2X1evQachT1wcoRpUBob7+9cmojgU6vkrKpqB3g2n+bRDGjO1R4SfCH3TgabcDL4I5hTcaS3gAA==" length="8336668" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.295-202612271251/BetterRDP-1.0.295-202612271251.zip" type="application/octet-stream" sparkle:edSignature="/A/y5tUrstFJD//OkkQ4wFjnN+9wEm8z8vAfNeaxwVCqA/gslrVtv164zEg80CIO2OUZjsIHK6DWiMvIy3TYDw==" length="8445002" />
     </item>
   </channel>
 </rss>
