@@ -3,15 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.297</title>
-      <pubDate>Mon, 28 Dec 2026 13:51:48 +0000</pubDate>
-      <sparkle:version>202612281349</sparkle:version>
-      <sparkle:shortVersionString>1.0.297</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.298</title>
+      <pubDate>Mon, 28 Dec 2026 15:37:48 +0000</pubDate>
+      <sparkle:version>202612281535</sparkle:version>
+      <sparkle:shortVersionString>1.0.298</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>feat: quicker while you act, sharp unless the link really cannot carry it</li>
+<li>fix(host): the phone's full-screen shape survives an unlock and a turn at once</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.297-202612281349/BetterRDP-1.0.297-202612281349.zip" type="application/octet-stream" sparkle:edSignature="WpqXUsG1jtgBWiaz8pIJaxxRQWP5Ye0GQCBr1tybSg7dA4m8/6zohShzkul6chPHnfFWz+ywGE/6mU6wI7TaCA==" length="8474952" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.298-202612281535/BetterRDP-1.0.298-202612281535.zip" type="application/octet-stream" sparkle:edSignature="+EzneLHYx8ApQoXZ7QmKcuzzMjL9RzqtT+FdgmLOh4LqwMpLmx66R6EWA2Pm4hNpVtNsFeu6QTKOKHgzNHbeCA==" length="8481350" />
     </item>
   </channel>
 </rss>
