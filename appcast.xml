@@ -3,16 +3,16 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.300</title>
-      <pubDate>Mon, 28 Dec 2026 17:30:43 +0000</pubDate>
-      <sparkle:version>202612281729</sparkle:version>
-      <sparkle:shortVersionString>1.0.300</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.302</title>
+      <pubDate>Mon, 28 Dec 2026 18:46:14 +0000</pubDate>
+      <sparkle:version>202612281844</sparkle:version>
+      <sparkle:shortVersionString>1.0.302</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix(viewer): lost replies with video still arriving are not a lost session</li>
-<li>fix(ios): a phone put away stays off the line until it is opened again</li>
+<li>fix(host): a capture stream that goes silent is noticed and restarted</li>
+<li>feat(ios): scroll with one finger on the trackpad's left edge</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.300-202612281729/BetterRDP-1.0.300-202612281729.zip" type="application/octet-stream" sparkle:edSignature="OT8FgC6ZPBvOt3XiRcRMSXrFzjR7DZo6irw3DZJqd5xnKlJpqFSlvqh9/tzjI55f6VKnag8PJofeDb82XonzCw==" length="8484004" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.302-202612281844/BetterRDP-1.0.302-202612281844.zip" type="application/octet-stream" sparkle:edSignature="ZQAwdwoXPKCW5QTEucOIvydV4Z13q441eB3gA7tCZujBIp05OIdSBQfatUYV0XZi9LDf+pci7ZolQmeJq3j6DA==" length="8501891" />
     </item>
   </channel>
 </rss>
