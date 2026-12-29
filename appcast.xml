@@ -3,15 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.304</title>
-      <pubDate>Tue, 29 Dec 2026 18:32:42 +0000</pubDate>
-      <sparkle:version>202612291830</sparkle:version>
-      <sparkle:shortVersionString>1.0.304</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.305</title>
+      <pubDate>Tue, 29 Dec 2026 23:29:27 +0000</pubDate>
+      <sparkle:version>202612292326</sparkle:version>
+      <sparkle:shortVersionString>1.0.305</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix(host): bursts after a quiet moment no longer cut the picture; time each step of a keystroke</li>
+<li>feat(mac): the remote desktop takes the shape of the viewer's window</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.304-202612291830/BetterRDP-1.0.304-202612291830.zip" type="application/octet-stream" sparkle:edSignature="ypX2lOb+pTKmfKlKwa06wo9//dwg/4TRwHsj2e+qns1NOwBtdV5A10nJJAOfsAeIGAsmyYZjt0JZvnF7C0hbDA==" length="8528171" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.305-202612292326/BetterRDP-1.0.305-202612292326.zip" type="application/octet-stream" sparkle:edSignature="1frQuU7b1OD6yXnKlSWDz/DeYQDpGT/FyAa1sxVCsjFWPbB9TZGvhPrW8EpeDdPgR3XAt2rqX3/EJ6k0OylLAA==" length="8539728" />
     </item>
   </channel>
 </rss>
