@@ -3,16 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.302</title>
-      <pubDate>Mon, 28 Dec 2026 18:46:14 +0000</pubDate>
-      <sparkle:version>202612281844</sparkle:version>
-      <sparkle:shortVersionString>1.0.302</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.303</title>
+      <pubDate>Tue, 29 Dec 2026 16:27:02 +0000</pubDate>
+      <sparkle:version>202612291624</sparkle:version>
+      <sparkle:shortVersionString>1.0.303</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix(host): a capture stream that goes silent is noticed and restarted</li>
-<li>feat(ios): scroll with one finger on the trackpad's left edge</li>
+<li>feat: the text box being typed in slides up above the keyboard</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.302-202612281844/BetterRDP-1.0.302-202612281844.zip" type="application/octet-stream" sparkle:edSignature="ZQAwdwoXPKCW5QTEucOIvydV4Z13q441eB3gA7tCZujBIp05OIdSBQfatUYV0XZi9LDf+pci7ZolQmeJq3j6DA==" length="8501891" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.303-202612291624/BetterRDP-1.0.303-202612291624.zip" type="application/octet-stream" sparkle:edSignature="u58Qk1d7aIF1TX8CLKiG1+aC4xO/Y88s5GH28Wl+Nm7ibr/VoaM7lyXrsMfDaASsVEiEJUU+U2Nyx6b5FrszCQ==" length="8506755" />
     </item>
   </channel>
 </rss>
