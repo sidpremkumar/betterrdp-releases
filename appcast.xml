@@ -3,18 +3,15 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.318</title>
-      <pubDate>Wed, 30 Dec 2026 13:41:26 +0000</pubDate>
-      <sparkle:version>202612301339</sparkle:version>
-      <sparkle:shortVersionString>1.0.318</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.319</title>
+      <pubDate>Wed, 30 Dec 2026 14:36:14 +0000</pubDate>
+      <sparkle:version>202612301430</sparkle:version>
+      <sparkle:shortVersionString>1.0.319</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix: a device that takes over from another starts from its own settings</li>
-<li>feat(ios): landscape click buttons float, the picture is a trackpad too, and the deck's side is a setting</li>
-<li>feat(ios): landscape deck on the right; the keyboard comes up over it and moves nothing</li>
-<li>feat(ios): landscape keys are a block on top of the trackpad; the Mac gets the right side</li>
+<li>feat: two devices at once on one Mac</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.318-202612301339/BetterRDP-1.0.318-202612301339.zip" type="application/octet-stream" sparkle:edSignature="IZeRXc5OrjrU/yXHK/MBbmaFG+ebJT6JnkM4hbMR5hhZzdG3m0YwI5jZKI+X6sOWEtTBDb80LP31GQ+W0gVyAQ==" length="8861757" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.319-202612301430/BetterRDP-1.0.319-202612301430.zip" type="application/octet-stream" sparkle:edSignature="k2UZX4OYo+mivyOF/UzIvryVeNOpjvc6NcaKvoHGRfP616tvziYJ4KpShDklUSn7fTW6LRBUa5SIKU1qqjf5Bw==" length="8930390" />
     </item>
   </channel>
 </rss>
