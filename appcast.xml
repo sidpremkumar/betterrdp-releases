@@ -3,17 +3,16 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.309</title>
-      <pubDate>Wed, 30 Dec 2026 00:30:45 +0000</pubDate>
-      <sparkle:version>202612300027</sparkle:version>
-      <sparkle:shortVersionString>1.0.309</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.311</title>
+      <pubDate>Wed, 30 Dec 2026 00:55:11 +0000</pubDate>
+      <sparkle:version>202612300052</sparkle:version>
+      <sparkle:shortVersionString>1.0.311</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>fix(transport): a direct path is timed before it is used</li>
-<li>feat(mac): trackpad gestures reach the other Mac</li>
-<li>feat(mac): a Retina picture between Macs while the link and the encoder have room</li>
+<li>fix(host): fitted desktops are sent with all their pixels when there is room</li>
+<li>feat(mac): typing and scrolling show at once; held ⌘ and word delete reach the other Mac</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.309-202612300027/BetterRDP-1.0.309-202612300027.zip" type="application/octet-stream" sparkle:edSignature="u8v95q9oxv8ZosRonj92W2FaPIPN48swK+PasUUNlrAy2AvF8ktK1piNcWHnObkH1qX59UUZRvE171b2UJOdBQ==" length="8677133" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.311-202612300052/BetterRDP-1.0.311-202612300052.zip" type="application/octet-stream" sparkle:edSignature="6u6QkBKQvBxyChvCQ/i6fmfyv6JzGpGFkKH9PaHm7O7SoTpGVDiQ1+2vow9Px0liuhRz9f/poPdRepGG3ILTBw==" length="8816014" />
     </item>
   </channel>
 </rss>
