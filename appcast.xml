@@ -3,15 +3,17 @@
   <channel>
     <title>BetterRDP</title>
     <item>
-      <title>BetterRDP 1.0.306</title>
-      <pubDate>Tue, 29 Dec 2026 23:52:21 +0000</pubDate>
-      <sparkle:version>202612292349</sparkle:version>
-      <sparkle:shortVersionString>1.0.306</sparkle:shortVersionString>
+      <title>BetterRDP 1.0.309</title>
+      <pubDate>Wed, 30 Dec 2026 00:30:45 +0000</pubDate>
+      <sparkle:version>202612300027</sparkle:version>
+      <sparkle:shortVersionString>1.0.309</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>perf(mac): the viewer draws only what changed, so new pictures do not queue</li>
+<li>fix(transport): a direct path is timed before it is used</li>
+<li>feat(mac): trackpad gestures reach the other Mac</li>
+<li>feat(mac): a Retina picture between Macs while the link and the encoder have room</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.306-202612292349/BetterRDP-1.0.306-202612292349.zip" type="application/octet-stream" sparkle:edSignature="HXTADAjjJCquNa/AQsyYAB5baq9Qd/XVU0Pu4/cG52HeMshp2Dl54AyZ4sMQd5wzZilfDgeXg2XiArbVHYT2Dg==" length="8540331" />
+      <enclosure url="https://github.com/sidpremkumar/betterrdp-releases/releases/download/mac-v1.0.309-202612300027/BetterRDP-1.0.309-202612300027.zip" type="application/octet-stream" sparkle:edSignature="u8v95q9oxv8ZosRonj92W2FaPIPN48swK+PasUUNlrAy2AvF8ktK1piNcWHnObkH1qX59UUZRvE171b2UJOdBQ==" length="8677133" />
     </item>
   </channel>
 </rss>
